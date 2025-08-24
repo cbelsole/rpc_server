@@ -1,0 +1,8 @@
+version: v2
+plugins:
+  - remote: buf.build/protocolbuffers/python
+    out: rpc-server-py
+  - remote: buf.build/protocolbuffers/pyi
+    out: rpc-server-py
+  - local: rpc-server-py/.venv/Scripts/protoc-gen-connect_python.exe
+    out: rpc-server-py

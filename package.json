@@ -1,0 +1,24 @@
+{
+  "name": "rpc_server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "client": "tsx rpc-server-ts/client.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "",
+  "description": "",
+  "dependencies": {
+    "@bufbuild/buf": "^1.56.0",
+    "@bufbuild/protobuf": "^2.7.0",
+    "@bufbuild/protoc-gen-es": "^2.7.0",
+    "@connectrpc/connect": "^2.0.4",
+    "@connectrpc/connect-fastify": "^2.0.4",
+    "@connectrpc/connect-node": "^2.0.4",
+    "fastify": "^5.5.0",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2"
+  }
+}
